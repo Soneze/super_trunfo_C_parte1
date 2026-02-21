@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Super Trunfo",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-o", "super_trunfo.exe",
+                "super_trunfo.c",
+                "-Wall"
+            ],
+            "group": "build",
+            "problemMatcher": ["$gcc"],
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            }
+        }
+    ]
+}
